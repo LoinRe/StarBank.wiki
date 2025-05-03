@@ -1,6 +1,7 @@
 # Архитектура
 
 ## Component Diagram
+```mermaid
 graph TD
     subgraph Clients
         Bot[TG Bot]
