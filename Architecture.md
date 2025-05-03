@@ -34,6 +34,6 @@ graph TD
     RecService --> Cache
     RecService --> JPA
     DynEngine --> JPA
-    Stats --> PG     // Предполагаем, что статистика пишется в основную БД правил
+    Stats --> PG
     JPA --> PG
     JPA --> H2
