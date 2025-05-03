@@ -1,52 +1,60 @@
 # Требования
 
-## User Stories
-| ID    | Как … | Я хочу … | Чтобы … |
-|-------|-------|----------|---------|
-| **US‑01** | Менеджер | создавать / удалять динамическое правило | управлять логикой рекомендаций |
-| **US‑02** | Менеджер | просматривать статистику срабатываний правил | анализировать эффективность |
-| **US‑03** | Пользователь | получать рекомендации через Telegram‑бот | видеть подходящие продукты |
-| **US‑04** | Пользователь | получать рекомендации через REST API | интегрировать в мобильное приложение |
-| **US‑05** | Внешняя система | сбросить кэш приложения | устранить устаревшие данные |
+## User Stories
+| ID | Как | Я хочу | Чтобы |
+|----|-----|--------|-------|
+| US‑01 | Менеджер | CRUD‑управлять динамическими правилами | контролировать рекомендации |
+| US‑02 | Менеджер | просматривать статистику правил | оценивать эффективность |
+| US‑03 | Пользователь | получать рекомендации в Telegram‑боте | видеть подходящие продукты |
+| US‑04 | Пользователь | получать рекомендации через REST API | использовать в мобильном приложении |
+| US‑05 | Внешняя система | сбросить кэш приложения | очистить устаревшие данные |
 
 ## Нефункциональные требования
 | ID | Требование |
 |----|------------|
-| **NFR‑01** | Время ответа API ≤ 200 мс в 95‑м перцентиле |
-| **NFR‑02** | 99,9 % доступности в месяц |
-| **NFR‑03** | Все HTTP‑эндпоинты описаны в OpenAPI и валидируются |
-| **NFR‑04** | Тест‑покрытие кода ≥ 80 % |
+| NFR‑01 | Время ответа API ≤ 200 мс |
+| NFR‑02 | Доступность 99,9 % |
+| NFR‑03 | Все эндпоинты описаны в OpenAPI |
+| NFR‑04 | Покрытие тестами ≥ 80 % |
 
-## Use‑Case Diagram
+## Диаграмма вариантов использования
 ```mermaid
-usecaseDiagram
-    actor Manager
-    actor User
-    actor ExternalSystem
+flowchart TD
+    User([Пользователь])
+    Manager([Менеджер])
+    Ext([Внешняя система])
 
-    User --> (Get Recommendations via Bot)
-    User --> (Get Recommendations via REST)
+    UC1[[Получить рекомендации (бот)]]
+    UC2[[Получить рекомендации (REST)]]
+    UC3[[Управлять правилами]]
+    UC4[[Просматривать статистику]]
+    UC5[[Сбросить кэш]]
 
-    Manager --> (Manage Dynamic Rules)
-    Manager --> (View Rule Stats)
-
-    ExternalSystem --> (Clear Caches)
+    User --> UC1
+    User --> UC2
+    Manager --> UC3
+    Manager --> UC4
+    Ext --> UC5
+yaml
+Копировать
+Редактировать
 
 ---
 
-## 2. Traceability (страница `Traceability`)
+### Traceability (страница `Traceability`)
 
 ```markdown
 # Матрица трассировки требований
+<!-- замените #NN и PR #NN на реальные номера -->
 
-| Req ID | GitHub Issue | Pull Request / Branch | Статус |
+| Req ID | GitHub Issue | Pull Request / Branch | Статус |
 |--------|--------------|-----------------------|--------|
-| US‑01  | #12 | !45 (feature/rule-crud) | Done |
-| US‑02  | #18 | !52 (feature/stats) | Done |
-| US‑03  | #22 | !60 (feature/telegram-bot) | Done |
-| US‑04  | #25 | !63 (feature/recommend-api) | Done |
-| US‑05  | #27 | !65 (feature/cache-endpoint) | Done |
-| NFR‑01 | #30 | – | Done |
-| NFR‑02 | #31 | – | Done |
-| NFR‑03 | #32 | !67 (swagger) | Done |
-| NFR‑04 | #33 | – | Done |
+| US‑01 | #NN | PR #NN (feature/rule-crud) | Done |
+| US‑02 | #NN | PR #NN (feature/stats) | Done |
+| US‑03 | #NN | PR #NN (feature/telegram-bot) | Done |
+| US‑04 | #NN | PR #NN (feature/recommend-api) | Done |
+| US‑05 | #NN | PR #NN (feature/cache-endpoint) | Done |
+| NFR‑01 | #NN | – | Done |
+| NFR‑02 | #NN | – | Done |
+| NFR‑03 | #NN | PR #NN (swagger) | Done |
+| NFR‑04 | #NN | – | Done |
