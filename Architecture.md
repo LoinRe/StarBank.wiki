@@ -9,7 +9,7 @@ graph TD
         Monitor[Monitoring System]
     end
 
-    subgraph "StarBank (Spring Boot)"  // <-- ИСПРАВЛЕНО ЗДЕСЬ
+    subgraph "StarBank (Spring Boot)"
         API[REST Controllers]
         RecService[Recommendation Service]
         DynEngine[Dynamic Rule Engine]
