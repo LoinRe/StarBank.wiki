@@ -1,5 +1,3 @@
-Ок, вот полная исправленная версия вашего Markdown-документа:
-
 # Требования
 
 ## User Stories
@@ -38,8 +36,12 @@ flowchart TD
     Manager --> UC3
     Manager --> UC4
     Ext --> UC5
+```
 
-Traceability (страница Traceability)
+---
+
+### Traceability (страница `Traceability`)
+
 # Матрица трассировки требований
 <!-- замените #NN и PR #NN на реальные номера -->
 
@@ -54,15 +56,3 @@ Traceability (страница Traceability)
 | NFR‑02 | #NN          | –                     | Done   |
 | NFR‑03 | #NN          | PR #NN (swagger)      | Done   |
 | NFR‑04 | #NN          | –                     | Done   |
-IGNORE_WHEN_COPYING_START
-content_copy
-download
-Use code [with caution](https://support.google.com/legal/answer/13505487).
-Markdown
-IGNORE_WHEN_COPYING_END
-Теперь блок `mermaid` отделен от остального контента, и рендеринг диаграммы должен работать корректно в системах, поддерживающих Mermaid (например, GitHub, GitLab).
-IGNORE_WHEN_COPYING_START
-content_copy
-download
-Use code [with caution](https://support.google.com/legal/answer/13505487).
-IGNORE_WHEN_COPYING_END
