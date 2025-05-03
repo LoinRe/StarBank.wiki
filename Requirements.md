@@ -31,3 +31,22 @@ usecaseDiagram
     Manager --> (View Rule Stats)
 
     ExternalSystem --> (Clear Caches)
+
+---
+
+## 2. Traceability (страница `Traceability`)
+
+```markdown
+# Матрица трассировки требований
+
+| Req ID | GitHub Issue | Pull Request / Branch | Статус |
+|--------|--------------|-----------------------|--------|
+| US‑01  | #12 | !45 (feature/rule-crud) | Done |
+| US‑02  | #18 | !52 (feature/stats) | Done |
+| US‑03  | #22 | !60 (feature/telegram-bot) | Done |
+| US‑04  | #25 | !63 (feature/recommend-api) | Done |
+| US‑05  | #27 | !65 (feature/cache-endpoint) | Done |
+| NFR‑01 | #30 | – | Done |
+| NFR‑02 | #31 | – | Done |
+| NFR‑03 | #32 | !67 (swagger) | Done |
+| NFR‑04 | #33 | – | Done |
