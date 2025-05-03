@@ -42,7 +42,6 @@ flowchart TD
 
 ### Traceability (страница `Traceability`)
 
-```markdown
 # Матрица трассировки требований
 <!-- замените #NN и PR #NN на реальные номера -->
 
@@ -57,4 +56,3 @@ flowchart TD
 | NFR‑02 | #NN          | –                     | Done   |
 | NFR‑03 | #NN          | PR #NN (swagger)      | Done   |
 | NFR‑04 | #NN          | –                     | Done   |
-```
