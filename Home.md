@@ -51,5 +51,3 @@ mvn clean package -DskipTests
 
 # Запуск приложения
 java -jar target/starbank-0.1.0.jar
-Репозиторий: https://github.com/LoinRe/StarBank
-Версия сборки и git‑хеш доступны по эндпоинту /actuator/info.
