@@ -32,7 +32,7 @@ Spring Boot‑сервис, который подбирает клиентам 
 ## Быстрые ссылки
 - **[Requirements](Requirements)** — User Story + NFR, Use‑Case‑диаграмма  
 - **[Architecture](Architecture)** — диаграммы компонентов и activity  
-- **[API ( Swagger UI )](https://github.com/LoinRe/StarBank/blob/main/docs/openapi.yaml)** — описание REST‑эндпоинтов  
+- **[API](https://github.com/LoinRe/StarBank/blob/main/docs/openapi.yaml)** — описание REST‑эндпоинтов  
 - **[Deployment](Deployment)** — окружение, команды запуска, переменные среды  
 - **[Traceability](Traceability)** — матрица «требование ↔ Issue/PR»  
 - **[Project Board](https://github.com/users/LoinRe/projects/2)** — ход работ команды  
