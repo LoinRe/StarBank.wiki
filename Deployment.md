@@ -7,7 +7,7 @@
 
 ## Сборка JAR-архива
 ```bash
-mvn clean package -DskipTests
+mvn clean package 
 ```
 
 ## Запуск приложения
