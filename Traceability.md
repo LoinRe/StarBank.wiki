@@ -1,16 +1,25 @@
-### Traceability 
+# Traceability 
 
-# Матрица трассировки требований
-<!-- замените #NN и PR #NN на реальные номера -->
+## Таблица трейсинга требований
 
-| Req ID | GitHub Issue | Pull Request / Branch | Статус |
-|--------|--------------|-----------------------|--------|
-| US‑01  | #NN          | PR #NN (feature/rule-crud) | Done   |
-| US‑02  | #NN          | PR #NN (feature/stats) | Done   |
-| US‑03  | #NN          | PR #NN (feature/telegram-bot) | Done   |
-| US‑04  | #NN          | PR #NN (feature/recommend-api) | Done   |
-| US‑05  | #NN          | PR #NN (feature/cache-endpoint) | Done   |
-| NFR‑01 | #NN          | –                     | Done   |
-| NFR‑02 | #NN          | –                     | Done   |
-| NFR‑03 | #NN          | PR #NN (swagger)      | Done   |
-| NFR‑04 | #NN          | –                     | Done   |
+| №  | Требование / User Story                          | GitHub Issue                                                                 | Ветка                                                                                             | Коммиты / Merge Request (если есть)                                                                                                   |
+|-----|-------------------------------------------------|-----------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| 1   | User Story: Initial Commit и базовый функционал (Issue 5) | [#5](https://github.com/LoinRe/StarBank/issues/5)                           | [main](https://github.com/LoinRe/StarBank/tree/main)                                              | [Initial commit](https://github.com/LoinRe/StarBank/commit/3e19b7d109b8296cf2d749ee51443581daac1f91) |
+| 2   | User Story: Базовый функционал (Issues 6–8)    | [#6](https://github.com/LoinRe/StarBank/issues/6), [#7](https://github.com/LoinRe/StarBank/issues/7), [#8](https://github.com/LoinRe/StarBank/issues/8) | [logica_bez_testov](https://github.com/LoinRe/StarBank/tree/logica_bez_testov)                    | [Коммит](https://github.com/LoinRe/StarBank/commit/9f8762de511c81c4296ecd5c81062bc07043e652)                                         |
+| 3   | User Story: Базовый функционал (Issue 9)       | [#9](https://github.com/LoinRe/StarBank/issues/9)                           | [logica_bez_testov](https://github.com/LoinRe/StarBank/tree/logica_bez_testov)                    | [Коммит](https://github.com/LoinRe/StarBank/commit/5731b9), [PR #17 (→ task-1)](https://github.com/LoinRe/StarBank/pull/17), [PR #19 (task-1 → main)](https://github.com/LoinRe/StarBank/pull/19) |
+| 4   | User Story: Удаление тестового файла TestController | [#10](https://github.com/LoinRe/StarBank/issues/10)                         | *(нет отдельной ветки, фиксировано в PR)*                                                        | [Коммит](https://github.com/LoinRe/StarBank/commit/5731b926e9e0c2bf84609e612dbd4b5c8a7acfcc)                                         |
+| 5   | User Story: Dynamic Rules                      | [#13](https://github.com/LoinRe/StarBank/issues/13)                         | [Task-1](https://github.com/LoinRe/StarBank/tree/Task-1)                                          | [Коммиты](https://github.com/LoinRe/StarBank/commit/878323cf1c57a42ce563f160031f16b03be0248c), [ae1227](https://github.com/LoinRe/StarBank/commit/ae12275bfe2914d1b4d19a11c4b0d47d09e7f900), [ab3e2a](https://github.com/LoinRe/StarBank/commit/ab3e2a95d70b1081fa4e2ba80897554f434c3e1a), [48a847](https://github.com/LoinRe/StarBank/commit/48a8477f200399f3c8a23214ab3dfadd561bc92b) |
+| 6   | User Story: API Dynamic Rules                  | [#14](https://github.com/LoinRe/StarBank/issues/14)                         | [Task-2-kushnir-Api-dynamic-rules](https://github.com/LoinRe/StarBank/tree/Task-2-kushnir-Api-dynamic-rules) | [Коммит](https://github.com/LoinRe/StarBank/commit/c7f1e250b48ffad6d42f1c8f9df772f4c8ae9e68)                                          |
+| 7   | User Story: Recommendation Dynamic Integration | [#15](https://github.com/LoinRe/StarBank/issues/15)                         | [Task-2-pulin-recommendation-dynamic-integration](https://github.com/LoinRe/StarBank/tree/Task-2-pulin-recommendation-dynamic-integration) | [Коммит](https://github.com/LoinRe/StarBank/commit/1de17a984d01f69435d3eb090c5f9f80b0ac70be)                                          |
+| 8   | User Story: Cache Implementation               | [#16](https://github.com/LoinRe/StarBank/issues/16)                         | [Task-2-kirill-cache](https://github.com/LoinRe/StarBank/tree/Task-2-kirill-cache)               | [Коммит](https://github.com/LoinRe/StarBank/commit/1956e0786af1fc3025ec6e0be003747b25403de8), [PR #23 (→ task-2)](https://github.com/LoinRe/StarBank/pull/23), [PR #24 (task-2 → main)](https://github.com/LoinRe/StarBank/pull/24) |
+| 9   | User Story: Telegram Bot Recommendations       | [#25](https://github.com/LoinRe/StarBank/issues/25)                         | [Task-3-kushnir-telegram-bot-recommendations](https://github.com/LoinRe/StarBank/tree/Task-3-kushnir-telegram-bot-recommendations) | [Коммит](https://github.com/LoinRe/StarBank/commit/f2cc748b1cc8dc03e370d34e27b4a80254a94e8f)                                          |
+| 10  | User Story: Telegram Bot RuleStats             | [#26](https://github.com/LoinRe/StarBank/issues/26)                         | [Task-3-krivobokov-telegram-bot-RuleStats](https://github.com/LoinRe/StarBank/tree/Task-3-krivobokov-telegram-bot-RuleStats) | [Коммит](https://github.com/LoinRe/StarBank/commit/b073cfcd49007daa4619052f5e2fc36505f8b0e1)                                          |
+| 11  | User Story: Telegram Bot RuleStats API         | [#27](https://github.com/LoinRe/StarBank/issues/27)                         | [Task-3-pulin-rule-stats-api](https://github.com/LoinRe/StarBank/tree/Task-3-pulin-rule-stats-api) | [Коммит](https://github.com/LoinRe/StarBank/commit/f395464a8d38d0d3f6f9fc4b89e688ac8fc6f09f)                                          |
+| 12  | User Story: Management Endpoints               | [#29](https://github.com/LoinRe/StarBank/issues/29)                         | [Task-3-isaev-management-endpoints](https://github.com/LoinRe/StarBank/tree/Task-3-isaev-management-endpoints) | [Коммит](https://github.com/LoinRe/StarBank/commit/f16732de6d35a4e09a3e1b4794c6242a4e00d83f), [PR #30 (→ task-3)](https://github.com/LoinRe/StarBank/pull/30), [PR #31 (task-3 → main)](https://github.com/LoinRe/StarBank/pull/31) |
+
+## Примечания
+- Для Issue #13 ветка `Task-1` определена по истории коммитов.
+- Для задач #5–8 указаны коммиты, PR делался через задачу #9.
+- Для задач #13–15 указаны коммиты, PR делался через задачу #16.
+- Для задач #25–27 указаны коммиты, PR делался через задачу #29.
+- Подробности см. [Project Board](https://github.com/users/LoinRe/projects/2) и [active branches](https://github.com/LoinRe/StarBank/branches/active).
